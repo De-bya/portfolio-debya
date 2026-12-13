@@ -26,7 +26,7 @@ export const educationEntries: EducationEntry[] = [
     title: "Engineering Degree in Data Engineering",
     organization:
       "École Nationale Supérieure d'Informatique et d'Analyse des Systèmes (ENSIAS)",
-    organizationUrl: "https://ensias.um5.ac.ma/page/g%C3%A9nie-de-la-data-gd",
+    organizationUrl: "https://ensias.um5.ac.ma/cources/genie-de-la-data-gd",
     dateRange: "2023 - 2025",
     description: [
       "Rabat, Morocco. Joined via a double-degree partnership between ENSIAS and ESP (see below)",
