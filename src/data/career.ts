@@ -35,7 +35,8 @@ export const careerEntries: CareerEntry[] = [
     dateRange: "July 2024 - September 2024",
     project: "BNM Data Platform: banking data warehouse",
     description: [
-      "A self-hosted data platform for a fictional bank inspired by the Mauritanian market. It answers three business questions: loan portfolio risk, branch performance against targets, and digital adoption. Real banking data is confidential, so I simulated a realistic bank: 10,000 customers, 31 branches and 2.1M transactions.",    ],
+      "A self-hosted data platform for a fictional bank inspired by the Mauritanian market. It answers three business questions: loan portfolio risk, branch performance against targets, and digital adoption. Real banking data is confidential, so I simulated a realistic bank: 10,000 customers, 31 branches and 2.1M transactions.",
+    ],
     bullets: [
       "Ingestion: incremental replication with Airbyte from SQL Server (simulated core banking) and MySQL (simulated mobile app) into PostgreSQL, through read-only accounts.",
       "Modeling: layered dbt project (staging, intermediate, SCD2 snapshot, star schema with 6 dimensions and 4 fact tables), including cleaning of inconsistent data entry and identification of duplicate customers by national ID number.",
@@ -44,7 +45,6 @@ export const careerEntries: CareerEntry[] = [
       "Data quality and security: 52 automated tests, including 3 reconciliations with the source systems; personal data isolated in a restricted schema with PostgreSQL roles.",
       "Orchestration and BI: nightly Airflow pipeline, including loan scoring, and 3 Metabase dashboards (Risk, Finance, Digital) created as code.",
       "Stack: Python, SQL, SQL Server, MySQL, Airbyte, PostgreSQL, dbt, Airflow, LightGBM, SHAP, MLflow, Metabase, Docker",
-            
     ],
   },
   {
