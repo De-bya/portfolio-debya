@@ -21,7 +21,7 @@ export const careerEntries: CareerEntry[] = [
     ],
     bullets: [
       "Built a daily recommendation workflow (scheduled Cloud Function) that queries BigQuery for users active in the past 24 hours, pulls their language preferences and learning history from Firestore, encodes a semantic user profile with Sentence-BERT (SBERT), and ranks content by cosine similarity against embedded topics and learnlists — writing the top results back to each user's homecontent sub-collection in Firestore for the mobile app to display.",
-      "Mitigated the cold-start problem for new users with no history by introducing a popularity-based fallback strategy, and designed the pipeline with future A/B testing of recommendation variants (SBERT-only vs. popularity-boosted vs. hybrid) in mind.",
+      "Mitigated the cold-start problem for new users with no history by introducing a popularity-based fallback strategy.",
       "Built a modular Text-to-Speech pipeline (Coqui TTS / XTTS) with two modes: a batch scheduler for existing flashcards and a real-time Pub/Sub trigger for newly created ones, generating audio for ~95% of all existing flashcards across 7 languages, with new cards processed in 1-3 minutes.",
       "Solved recurring Cloud Function timeouts on large learnlists by redistributing the workload through Pub/Sub instead of a single HTTP-triggered function, and added worker-level batching, CPU inference, lazy model loading, and increased memory allocation to keep the 380MB XTTS model within execution limits.",
       "Designed the TTS wrapper to be provider-agnostic, so ElevenLabs or Amazon Polly could later be swapped in without changing the surrounding pipeline.",
