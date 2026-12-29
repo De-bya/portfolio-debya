@@ -33,7 +33,7 @@ export const careerEntries: CareerEntry[] = [
     title: "Data Engineering Intern",
     organization: "Banque Nationale de Mauritanie (BNM)",
     dateRange: "July 2024 - September 2024",
-    project: "BNM Data Platform — Open-source data warehouse for a bank",
+    project: "BNM Data Platform: banking data warehouse",
     description: [
       "A self-hosted data platform for a fictional bank inspired by the Mauritanian market. It answers three business questions: loan portfolio risk, branch performance against targets, and digital adoption. Real banking data is confidential, so I simulated a realistic bank: 10,000 customers, 31 branches and 2.1M transactions.",    ],
     bullets: [
