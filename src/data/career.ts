@@ -35,15 +35,16 @@ export const careerEntries: CareerEntry[] = [
     dateRange: "July 2024 - September 2024",
     project: "BNM Data Platform — Open-source data warehouse for a bank",
     description: [
-      "Designed and built a self-hosted data platform that centralizes the core banking system and the mobile banking app into a PostgreSQL warehouse, answering three business questions: loan portfolio risk, branch performance against targets, and digital adoption.",
-    ],
+      "A self-hosted data platform for a fictional bank inspired by the Mauritanian market. It answers three business questions: loan portfolio risk, branch performance against targets, and digital adoption. Real banking data is confidential, so I simulated a realistic bank: 10,000 customers, 31 branches and 2.1M transactions.",    ],
     bullets: [
-      "Designed a self-hosted bank data warehouse (Docker): incremental replication with Airbyte from the SQL Server core banking system and the MySQL mobile app backend into PostgreSQL, through read-only accounts.",
-      "Layered dbt modeling (staging, intermediate, SCD2 snapshot, star schema with 6 dimensions and 4 fact tables): cleaning of front-office data entry and identification of duplicate customers by national ID number.",
-      "Computed each loan's days past due at every month-end, its classification, and its provisions; built business marts for risk (NPL, PAR30/90), branch performance against targets, and digital adoption.",
-      "49 data-quality tests, including 3 reconciliation tests against the source systems (balances recomputed to the ouguiya across 2.1M transactions); access secured with PostgreSQL roles, with personal data isolated in a restricted schema.",
-      "Nightly orchestration with Airflow and 3 Metabase dashboards (Risk, Finance, Digital) created as code through the API.",
-      "Built with Python, SQL Server, MySQL, Airbyte, PostgreSQL, dbt, Apache Airflow, Metabase, and Docker.",
+      "Ingestion: incremental replication with Airbyte from SQL Server (simulated core banking) and MySQL (simulated mobile app) into PostgreSQL, through read-only accounts.",
+      "Modeling: layered dbt project (staging, intermediate, SCD2 snapshot, star schema with 6 dimensions and 4 fact tables), including cleaning of inconsistent data entry and identification of duplicate customers by national ID number.",
+      "Credit risk: days past due, classification and provisions for each loan at every month-end, with business marts for NPL and PAR30/90, branch performance and digital adoption.",
+      "Machine learning: LightGBM model that flags loans at risk before the first missed payment (ROC-AUC 0.90 on simulated data, time-based validation), with a cost-based decision rule, SHAP explanations and MLflow tracking.",
+      "Data quality and security: 52 automated tests, including 3 reconciliations with the source systems; personal data isolated in a restricted schema with PostgreSQL roles.",
+      "Orchestration and BI: nightly Airflow pipeline, including loan scoring, and 3 Metabase dashboards (Risk, Finance, Digital) created as code.",
+      "Stack: Python, SQL, SQL Server, MySQL, Airbyte, PostgreSQL, dbt, Airflow, LightGBM, SHAP, MLflow, Metabase, Docker",
+            
     ],
   },
   {
